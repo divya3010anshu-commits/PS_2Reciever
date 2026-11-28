@@ -1,0 +1,50 @@
+[*]
+[*] GTKWave Configuration for PS/2 Keyboard Receiver (RTL Rush 2026)
+[*] Open with: gtkwave waves/ps2_receiver.vcd waves/ps2_receiver.gtkw
+[*]
+[dumpfile] "waves/ps2_receiver.vcd"
+[timestart] 0
+[size] 1440 860
+[pos] -1 -1
+*-14.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_ps2_receiver.
+[treeopen] tb_ps2_receiver.dut.
+@200
+-Clock & Reset
+@28
+tb_ps2_receiver.clk
+tb_ps2_receiver.rst
+@200
+-PS/2 Raw Bus & Input Sampler
+@28
+tb_ps2_receiver.ps2_clk
+tb_ps2_receiver.ps2_data
+tb_ps2_receiver.dut.ps2_clk_sync
+tb_ps2_receiver.dut.ps2_data_sync
+tb_ps2_receiver.dut.bit_valid
+tb_ps2_receiver.dut.bit_data
+@200
+-Frame Validator
+@28
+tb_ps2_receiver.dut.u_frame_validator.state
+@24
+tb_ps2_receiver.dut.u_frame_validator.bit_count[3:0]
+@22
+tb_ps2_receiver.dut.u_frame_validator.shift_reg[10:0]
+tb_ps2_receiver.dut.frame_byte[7:0]
+@28
+tb_ps2_receiver.dut.byte_valid
+tb_ps2_receiver.dut.frame_error
+@200
+-Event Decoder & Receiver Outputs
+@28
+tb_ps2_receiver.dut.u_event_decoder.state[1:0]
+@22
+tb_ps2_receiver.scan_code[7:0]
+@28
+tb_ps2_receiver.event_valid
+tb_ps2_receiver.key_release
+tb_ps2_receiver.key_extended
+tb_ps2_receiver.error
+[pattern_trace] 1
+[pattern_trace] 0
