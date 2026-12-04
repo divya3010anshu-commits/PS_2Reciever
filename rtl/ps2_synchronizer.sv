@@ -1,14 +1,6 @@
 `timescale 1ns/1ps
 
-//==============================================================================
-// Module      : ps2_synchronizer
-// Project     : PS/2 Keyboard Receiver (RTL Rush 2026)
-// Description : Input Sampling Module.
-//               Synchronizes asynchronous PS/2 clock and data signals into the
-//               system clock domain using multi-stage flip-flop synchronizers,
-//               detects the falling edge of the synchronized PS/2 clock, and
-//               samples exactly one data bit per falling edge.
-//==============================================================================
+
 
 module ps2_synchronizer (
     input  logic clk,           // System clock
