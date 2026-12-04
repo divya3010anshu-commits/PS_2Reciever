@@ -1,18 +1,5 @@
 `timescale 1ns/1ps
 
-//==============================================================================
-// Module      : ps2_frame_validator
-// Project     : PS/2 Keyboard Receiver (RTL Rush 2026)
-// Description : Frame Validation Module.
-//               Collects 11-bit PS/2 serial frames:
-//                 bit  0    : Start bit (must be 0)
-//                 bits 1..8 : 8 data bits (LSB first)
-//                 bit  9    : Odd parity bit (total 1s across data + parity is odd)
-//                 bit 10    : Stop bit (must be 1)
-//               Validates start, stop, and odd parity bits. Outputs a one-cycle
-//               byte_valid pulse with the decoded byte on valid frames, or a
-//               one-cycle frame_error pulse while discarding invalid frames.
-//==============================================================================
 
 module ps2_frame_validator (
     input  logic       clk,         // System clock
