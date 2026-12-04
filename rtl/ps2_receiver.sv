@@ -1,13 +1,6 @@
 `timescale 1ns/1ps
 
-//==============================================================================
-// Module      : ps2_receiver
-// Project     : PS/2 Keyboard Receiver (RTL Rush 2026)
-// Description : Top-level PS/2 Keyboard Receiver integrating:
-//                 1. ps2_synchronizer    (Input Sampling Module)
-//                 2. ps2_frame_validator (Frame Validation Module)
-//                 3. ps2_event_decoder   (Event Decoder Module)
-//==============================================================================
+
 
 module ps2_receiver (
     input  logic       clk,          // System clock
