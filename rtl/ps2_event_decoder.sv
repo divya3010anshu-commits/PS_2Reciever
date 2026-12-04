@@ -1,15 +1,6 @@
 `timescale 1ns/1ps
 
-//==============================================================================
-// Module      : ps2_event_decoder
-// Project     : PS/2 Keyboard Receiver (RTL Rush 2026)
-// Description : Event Decoder Module.
-//               Decodes validated PS/2 Scan Code Set 2 bytes into complete key
-//               press and release events, handling normal keys, F0 break/release
-//               prefixes, and E0 extended-key prefixes (including arrow keys).
-//               Prefix bytes alone never generate events, and any frame error
-//               clears pending prefix state and asserts a one-cycle error pulse.
-//==============================================================================
+
 
 module ps2_event_decoder (
     input  logic       clk,          // System clock
